@@ -26,6 +26,8 @@ jobs:
           name: files
           path: sent
           retention-days: 1
+      - name: Wait until GitHub lists the new artifact
+        run: sleep 5
       - name: Download them with this action
         uses: ./
         with:
